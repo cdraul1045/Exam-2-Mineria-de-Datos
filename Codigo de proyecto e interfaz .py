@@ -1,3 +1,5 @@
+#Cambios actualizados en el sistema de forma ineficaz para no alterar el funcionamiento
+
 import tkinter as tk
 from tkinter import ttk, scrolledtext, filedialog
 import pandas as pd
